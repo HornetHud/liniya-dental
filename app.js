@@ -10,6 +10,7 @@ burger.onclick=()=>toggle(!menu.matches('.open'))
 document.addEventListener('click',e=>{if(!burger.contains(e.target))toggle(false)})
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.matches('.open')){toggle(false);burger.focus()}})
 document.addEventListener('focusin',e=>{if(!e.target.closest('header'))toggle(false)})
+const servicePrices=['Лечение кариеса от 5 000 ₽','от 4 500 ₽','Консультация 2 000 ₽','По итогам консультации','По итогам консультации','По итогам консультации']
 const services=[
  ['Терапия','Диагностика и лечение зубов.','На приёме обсудим, что вас беспокоит, проведём осмотр и объясним возможные варианты лечения.'],
  ['Профессиональная гигиена','Уход за полостью рта.','Обсудим привычный уход, этапы профессиональной чистки и выбор средств для домашней гигиены.'],
@@ -38,6 +39,8 @@ function init(form){
  form.onsubmit=e=>{
  e.preventDefault()
  form.reset()
+ name.setCustomValidity('')
+ phone.setCustomValidity('')
  output.textContent='Демо: заявка не отправлена'
  output.scrollIntoView({block:'nearest'})
  }
@@ -54,7 +57,7 @@ function book(service=''){
 services.forEach(([title,desc,more],i)=>{
  $('select').add(new Option(title))
  const card=document.createElement('button')
- card.innerHTML='<img loading="lazy" src="care'+i+'.webp" alt=""><b>'+title+'</b>'+desc
+ card.innerHTML='<img loading="lazy" src="care'+i+'.webp" alt=""><b>'+title+'</b><span class="service-desc">'+desc+'</span><span class="service-meta"><strong>'+servicePrices[i]+'</strong><span>Подробнее</span></span>'
  card.onclick=()=>{
  const p=document.createElement('p'),btn=$('.actions button').cloneNode(true)
  p.textContent=desc+' '+more
@@ -65,7 +68,7 @@ services.forEach(([title,desc,more],i)=>{
  $('#services .grid').append(card)
 })
 init($('form'))
-document.querySelectorAll('[data-book]').forEach(btn=>btn.onclick=()=>book())
+document.querySelectorAll('[data-book]').forEach(btn=>btn.onclick=()=>book(btn.dataset.service||'Первичная консультация'))
 document.querySelectorAll('#faq button').forEach(btn=>{
  const panel=btn.nextElementSibling
  panel.inert=true
