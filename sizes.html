@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Проверка адаптивности</title>
+<style>body{margin:0}iframe{border:0;display:block;transform-origin:top left}</style>
+<script type="module">
+for(const w of [1440,1024,768,390,360]){
+const f=document.createElement('iframe'),label=document.createElement('div')
+f.width=w; f.height=w>740?900:844
+const k=Math.min(1,innerWidth/w)
+f.style.transform='scale('+k+')'
+f.style.marginBottom=(k-1)*f.height+'px'
+f.src='index.html'
+f.onload=async()=>{
+const d=f.contentDocument
+await d.fonts.ready
+label.textContent=w+' → '+d.documentElement.scrollWidth+'px'
+}
+document.body.append(label,f)
+}
+</script>

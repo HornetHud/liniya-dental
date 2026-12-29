@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru" id="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЛИНИЯ — демонстрационный сайт стоматологии</title>
+<meta name="description" content="Демонстрационный проект стоматологии «ЛИНИЯ» в Новосибирске. Знакомство с клиникой, услугами и специалистами. Все персонажи и цены вымышлены.">
+<meta name="theme-color" content="#f7f6f2">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top">ЛИНИЯ.<svg viewBox="0 0 120 14" aria-hidden="true"><path d="M2 1Q55 24 118 1" stroke="currentColor" stroke-width="2" fill="none"/></svg></a>
+<nav id="menu"><a href="#about">О клинике</a><a href="#services">Услуги</a><a href="#team">Врачи</a><a href="#prices">Цены</a><a href="#contacts">Контакты</a></nav>
+<button class="cta" data-book>Записаться</button>
+<button id="burger" aria-controls="menu" aria-label="Меню" aria-expanded="false"></button>
+</div></header>
+<main>
+<section class="hero wrap">
+<div class="intro">
+<div class="tag">Современная стоматология · Новосибирск</div>
+<h1>Улыбка, с которой<br> начинается<br> <span>уверенность<svg viewBox="0 0 440 25" aria-hidden="true"><path d="M1 3 Q195 40 439 1 Q240 49 1 3" fill="#94b3a2"/></svg></span></h1>
+<p>Внимательное отношение, понятный план лечения и комфорт на каждом этапе. Стоматология, в которую хочется возвращаться.</p>
+<div class="actions"><button class="cta" data-book>Записаться на консультацию</button><a href="#services">Посмотреть услуги</a></div>
+</div>
+<figure><img src="smile.webp" fetchpriority="high" alt="Девушка улыбается в лучах солнца">
+<figcaption><span aria-live="polite">Забота начинается<br> с первого знакомства</span><button aria-label="Предыдущая фотография"></button><button aria-label="Следующая фотография"></button></figcaption></figure>
+</section>
+<section class="wrap split" id="about">
+<img src="room.webp" alt="Светлая приёмная с оливковым деревом и каменной стойкой">
+<div><div class="tag">О клинике</div><h2>Стоматология с человеческим лицом</h2>
+<p>Мы верим, что посещение стоматолога должно начинаться с доверия. Поэтому уделяем внимание вашему комфорту, подробно объясняем каждый этап и вместе выбираем подходящий план лечения.</p>
+<ul><li><b>Понятный план лечения</b> — обсуждаем этапы и стоимость заранее.</li><li><b>Внимательное отношение</b> — учитываем индивидуальные пожелания.</li><li><b>Современный подход</b> — создаём комфортную атмосферу для каждого пациента.</li></ul></div></section>
+<section id="services" class="wrap"><div class="tag">Услуги</div><h2>Забота о вашей улыбке</h2><div class="grid"></div></section>
+<section id="team" class="wrap"><div class="tag">Врачи</div><h2>Люди, которым можно доверять</h2>
+<div class="grid">
+<article><img loading="lazy" src="doctor0.webp" alt="Портрет Анны Морозовой"><h3>Анна Морозова</h3>Стоматолог-терапевт</article>
+<article><img loading="lazy" src="doctor1.webp" alt="Портрет Максима Власова"><h3>Максим Власов</h3>Стоматолог-ортопед</article>
+<article><img loading="lazy" src="doctor2.webp" alt="Портрет Елены Соколовой"><h3>Елена Соколова</h3>Стоматолог-ортодонт</article>
+</div><small>Все специалисты — вымышленные персонажи демонстрационного проекта.</small></section>
+<section class="visit"><div class="wrap"><div class="tag">Первый визит</div><h2>Всё начинается с разговора</h2>
+<ol><li>Знакомство и обсуждение пожеланий.</li><li>Осмотр и необходимая диагностика.</li><li>Обсуждение индивидуального плана.</li><li>Согласование дальнейших шагов.</li></ol></div></section>
+<section class="wrap split" id="prices"><div><div class="tag">Цены</div><h2>Стоимость без неожиданностей</h2></div>
+<div><dl><dt>Первичная консультация</dt><dd>1 500 ₽</dd><dt>Профессиональная гигиена</dt><dd>от 4 500 ₽</dd><dt>Лечение кариеса</dt><dd>от 5 000 ₽</dd><dt>Консультация ортодонта</dt><dd>2 000 ₽</dd></dl>
+<small>Цены приведены для демонстрации интерфейса. Фактическая стоимость определяется после консультации.</small></div></section>
+<section class="wrap split" id="faq"><div><div class="tag">Частые вопросы</div><h2>Ответы на ваши вопросы</h2></div>
+<div>
+<button aria-expanded="false">Как записаться?</button><div><p>Выберите интересующую услугу и заполните форму записи.</p></div>
+<button aria-expanded="false">Можно ли узнать стоимость заранее?</button><div><p>Предварительную стоимость можно обсудить на консультации.</p></div>
+<button aria-expanded="false">Что взять на первый приём?</button><div><p>Уточните список необходимых документов у администратора клиники.</p></div>
+</div></section>
+<section id="contacts"><div class="wrap split"><div><div class="tag">Запись</div><h2>Сделайте первый шаг к своей улыбке</h2><p>Выберите удобное для вас время знакомства с клиникой.</p></div>
+<form autocomplete="off" method="dialog">
+<label>Имя<input required placeholder="Ваше имя" maxlength="60"></label>
+<label>Телефон<input type="tel" required maxlength="24" placeholder="+7 (___) ___-__-__"></label>
+<label>Услуга<select required><option value="">Выберите услугу</option><option>Первичная консультация</option></select></label>
+<small>Демо-форма. Используйте вымышленные данные. Они не сохраняются и не передаются.</small>
+<button class="cta">Записаться на консультацию</button><output role="status"></output>
+</form></div></section>
+</main>
+<footer class="wrap"><div class="bar"></div><div>Новосибирск <span>Демонстрационный проект веб-дизайна. Клиника «ЛИНИЯ» вымышлена.</span></div></footer>
+<dialog aria-labelledby="modalTitle"><div><button class="close" aria-label="Закрыть">×</button><h2 id="modalTitle"></h2><div id="body"></div></div></dialog>
+</body></html>
